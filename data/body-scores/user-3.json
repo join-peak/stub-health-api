@@ -1,0 +1,17 @@
+{
+  "userId": "user-3",
+  "biologicalAge": 25.8,
+  "chronologicalAge": 28,
+  "scores": [
+    { "category": "heart", "label": "Heart", "score": 95, "previousScore": 93, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "liver", "label": "Liver", "score": 92, "previousScore": 90, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "brain", "label": "Brain", "score": 85, "previousScore": 83, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "kidney", "label": "Kidney", "score": 96, "previousScore": 94, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "hormones", "label": "Hormones", "score": 70, "previousScore": 73, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "metabolism", "label": "Metabolism", "score": 88, "previousScore": 85, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "immunity", "label": "Immunity", "score": 58, "previousScore": 61, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "skin", "label": "Skin", "score": 90, "previousScore": 88, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "bones", "label": "Bones", "score": 94, "previousScore": 92, "updatedAt": "2026-03-01T08:00:00Z" },
+    { "category": "gut", "label": "Gut", "score": 78, "previousScore": 75, "updatedAt": "2026-03-01T08:00:00Z" }
+  ]
+}

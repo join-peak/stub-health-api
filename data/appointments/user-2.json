@@ -1,0 +1,47 @@
+[
+  {
+    "id": "apt-u2-001",
+    "type": "blood_draw",
+    "providerName": "Dr. Maria Santos",
+    "scheduledAt": "2026-02-25T08:30:00Z",
+    "location": "Peak Health Clinic, 456 Vitality Blvd",
+    "status": "completed",
+    "notes": "Fasting glucose and HbA1c panel"
+  },
+  {
+    "id": "apt-u2-002",
+    "type": "consultation",
+    "providerName": "Dr. Robert Patel",
+    "scheduledAt": "2026-03-05T11:00:00Z",
+    "location": "Peak Health Clinic, 456 Vitality Blvd",
+    "status": "completed",
+    "notes": "Discuss pre-diabetes diagnosis and lifestyle changes"
+  },
+  {
+    "id": "apt-u2-003",
+    "type": "follow_up",
+    "providerName": "Dr. Robert Patel",
+    "scheduledAt": "2026-03-15T10:00:00Z",
+    "location": "Peak Health Clinic, 456 Vitality Blvd",
+    "status": "cancelled",
+    "notes": "Patient rescheduled due to work conflict"
+  },
+  {
+    "id": "apt-u2-004",
+    "type": "follow_up",
+    "providerName": "Dr. Robert Patel",
+    "scheduledAt": "2026-03-28T10:00:00Z",
+    "location": "Peak Health Clinic, 456 Vitality Blvd",
+    "status": "upcoming",
+    "notes": "Rescheduled follow-up: nutrition counseling and glucose monitoring review"
+  },
+  {
+    "id": "apt-u2-005",
+    "type": "blood_draw",
+    "providerName": "Dr. Maria Santos",
+    "scheduledAt": "2026-04-10T07:30:00Z",
+    "location": "Peak Health Clinic, 456 Vitality Blvd",
+    "status": "upcoming",
+    "notes": "Repeat fasting glucose and metabolic panel"
+  }
+]

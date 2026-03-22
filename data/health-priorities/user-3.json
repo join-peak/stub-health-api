@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hp-3-1",
+    "category": "biomarker",
+    "title": "Increase Vitamin D",
+    "recommendation": "Your 25-hydroxy Vitamin D level is at 22 ng/mL, which is insufficient, especially for someone with your training demands. Low Vitamin D impairs immune function, recovery, and bone remodeling -- all critical for athletic performance. I'm recommending 5,000 IU of Vitamin D3 daily with a fat-containing meal, plus 15-20 minutes of midday sun exposure when possible. We'll recheck in 8 weeks.",
+    "targetMetric": "Vitamin D",
+    "targetValue": 50,
+    "currentValue": 22,
+    "unit": "ng/mL",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-3-2",
+    "category": "activity",
+    "title": "Manage Training Load",
+    "recommendation": "Your training intensity distribution shows 78% of your sessions are in the high-intensity zone, which isn't sustainable and is likely contributing to your suppressed immunity markers. Shift toward an 80/20 polarized model -- 80% of training at low intensity, 20% at high intensity. This will improve your aerobic base and allow your immune system to recover between hard sessions.",
+    "targetMetric": "High Intensity Ratio",
+    "targetValue": 20,
+    "currentValue": 78,
+    "unit": "%",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-3-3",
+    "category": "sleep",
+    "title": "Improve Recovery",
+    "recommendation": "While your total sleep time is around 7.2 hours, your deep sleep percentage is only 12%, which is below the 15-20% range I'd like to see for optimal athletic recovery. Avoid screens and intense exercise within 2 hours of bedtime, keep your room at 65-67 degrees Fahrenheit, and consider magnesium glycinate (400mg) about 30 minutes before bed to promote deeper sleep stages.",
+    "targetMetric": "Deep Sleep",
+    "targetValue": 18,
+    "currentValue": 12,
+    "unit": "%",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-3-4",
+    "category": "nutrition",
+    "title": "Boost Immunity",
+    "recommendation": "Your white blood cell count and immunoglobulin levels are trending low, which correlates with your heavy training load. Beyond addressing the training intensity issue, I want you to increase your intake of zinc-rich foods like pumpkin seeds and shellfish, add 1,000mg of Vitamin C daily, and make sure you're consuming at least 1.6g of protein per kilogram of body weight to support immune cell production.",
+    "targetMetric": "White Blood Cells",
+    "targetValue": 5.5,
+    "currentValue": 3.8,
+    "unit": "K/uL",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  }
+]

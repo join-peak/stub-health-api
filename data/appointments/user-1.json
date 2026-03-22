@@ -1,0 +1,38 @@
+[
+  {
+    "id": "apt-u1-001",
+    "type": "blood_draw",
+    "providerName": "Dr. Sarah Kim",
+    "scheduledAt": "2026-03-01T08:00:00Z",
+    "location": "Peak Health Clinic, 123 Wellness Ave",
+    "status": "completed",
+    "notes": "Quarterly blood panel"
+  },
+  {
+    "id": "apt-u1-002",
+    "type": "consultation",
+    "providerName": "Dr. James Chen",
+    "scheduledAt": "2026-03-10T14:30:00Z",
+    "location": "Peak Health Clinic, 123 Wellness Ave",
+    "status": "completed",
+    "notes": "Review blood work results, discuss LDL levels"
+  },
+  {
+    "id": "apt-u1-003",
+    "type": "follow_up",
+    "providerName": "Dr. Sarah Kim",
+    "scheduledAt": "2026-04-01T09:00:00Z",
+    "location": "Peak Health Clinic, 123 Wellness Ave",
+    "status": "upcoming",
+    "notes": "Follow-up on cholesterol management plan"
+  },
+  {
+    "id": "apt-u1-004",
+    "type": "blood_draw",
+    "providerName": "Dr. Sarah Kim",
+    "scheduledAt": "2026-04-15T07:30:00Z",
+    "location": "Peak Health Clinic, 123 Wellness Ave",
+    "status": "upcoming",
+    "notes": "Lipid panel recheck"
+  }
+]

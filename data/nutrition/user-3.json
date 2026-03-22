@@ -1,0 +1,560 @@
+[
+  {
+    "date": "2026-02-22",
+    "calories": 3200,
+    "protein": 180,
+    "fiber": 25,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 78,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 20,
+    "saturatedFat": 22,
+    "addedSugar": 15,
+    "alcohol": 0,
+    "meals": [
+      { "name": "6-egg omelette with turkey and spinach", "time": "06:30" },
+      { "name": "Protein shake with oats and banana", "time": "10:00" },
+      { "name": "Double chicken breast with brown rice and broccoli", "time": "13:00" },
+      { "name": "Grilled steak with sweet potato and asparagus", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-02-23",
+    "calories": 3400,
+    "protein": 190,
+    "fiber": 22,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 75,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 22,
+    "saturatedFat": 24,
+    "addedSugar": 18,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Protein pancakes with eggs and turkey sausage", "time": "06:30" },
+      { "name": "Mass gainer shake with peanut butter", "time": "10:30" },
+      { "name": "Grilled salmon with pasta and vegetables", "time": "13:00" },
+      { "name": "Chicken thighs with rice and black beans", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-02-24",
+    "calories": 3100,
+    "protein": 175,
+    "fiber": 28,
+    "plantVariety": 10,
+    "fermentedServings": 1,
+    "micronutrientScore": 82,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 17,
+    "saturatedFat": 20,
+    "addedSugar": 12,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Greek yogurt parfait with nuts and honey", "time": "06:45" },
+      { "name": "Tuna and avocado rice bowl", "time": "10:30" },
+      { "name": "Grilled chicken with quinoa and roasted vegetables", "time": "13:30" },
+      { "name": "Lean beef burger with sweet potato fries and salad", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-02-25",
+    "calories": 3350,
+    "protein": 195,
+    "fiber": 24,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 77,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 21,
+    "saturatedFat": 23,
+    "addedSugar": 16,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Egg white scramble with oatmeal and berries", "time": "06:30" },
+      { "name": "Whey protein shake with banana and almond butter", "time": "09:30" },
+      { "name": "Turkey breast with jasmine rice and green beans", "time": "13:00" },
+      { "name": "Baked chicken with roasted potatoes and salad", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-02-26",
+    "calories": 2900,
+    "protein": 160,
+    "fiber": 26,
+    "plantVariety": 9,
+    "fermentedServings": 1,
+    "micronutrientScore": 80,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 18,
+    "saturatedFat": 19,
+    "addedSugar": 13,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Overnight oats with whey protein and mixed berries", "time": "07:00" },
+      { "name": "Grilled chicken wrap with hummus and vegetables", "time": "12:00" },
+      { "name": "Salmon fillet with wild rice and steamed broccoli", "time": "18:00" },
+      { "name": "Casein shake before bed", "time": "21:30" }
+    ]
+  },
+  {
+    "date": "2026-02-27",
+    "calories": 3250,
+    "protein": 185,
+    "fiber": 23,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 76,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 23,
+    "saturatedFat": 25,
+    "addedSugar": 17,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Whole wheat French toast with eggs and fruit", "time": "06:30" },
+      { "name": "Post-workout protein shake with creatine", "time": "10:00" },
+      { "name": "Chicken breast with brown rice and mixed vegetables", "time": "13:30" },
+      { "name": "Ground turkey stir-fry with noodles", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-02-28",
+    "calories": 3500,
+    "protein": 200,
+    "fiber": 21,
+    "plantVariety": 6,
+    "fermentedServings": 0,
+    "micronutrientScore": 72,
+    "glycemicSpikes": 4,
+    "ultraprocessedPercent": 26,
+    "saturatedFat": 28,
+    "addedSugar": 20,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Scrambled eggs with bacon, toast, and hash browns", "time": "07:00" },
+      { "name": "Protein shake with oats and peanut butter", "time": "10:30" },
+      { "name": "Double chicken burrito bowl with extra rice", "time": "13:00" },
+      { "name": "Ribeye steak with loaded baked potato", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-01",
+    "calories": 3150,
+    "protein": 178,
+    "fiber": 27,
+    "plantVariety": 9,
+    "fermentedServings": 1,
+    "micronutrientScore": 81,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 16,
+    "saturatedFat": 20,
+    "addedSugar": 11,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Cottage cheese with pineapple and granola", "time": "06:45" },
+      { "name": "Grilled chicken with sweet potato and kale", "time": "12:00" },
+      { "name": "Protein smoothie bowl with seeds", "time": "15:30" },
+      { "name": "Baked tilapia with rice and steamed vegetables", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "calories": 3300,
+    "protein": 188,
+    "fiber": 24,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 78,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 20,
+    "saturatedFat": 22,
+    "addedSugar": 15,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Protein waffles with eggs and turkey bacon", "time": "06:30" },
+      { "name": "Tuna steak with couscous and roasted peppers", "time": "12:30" },
+      { "name": "Post-workout whey shake with banana", "time": "16:00" },
+      { "name": "Grilled chicken with pasta and marinara", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-03-03",
+    "calories": 2800,
+    "protein": 155,
+    "fiber": 30,
+    "plantVariety": 11,
+    "fermentedServings": 2,
+    "micronutrientScore": 85,
+    "glycemicSpikes": 1,
+    "ultraprocessedPercent": 15,
+    "saturatedFat": 18,
+    "addedSugar": 10,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Smoothie with spinach, protein, and mixed berries", "time": "07:00" },
+      { "name": "Grilled shrimp with brown rice and avocado salad", "time": "12:30" },
+      { "name": "Lean ground beef with lentils and roasted vegetables", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-04",
+    "calories": 3400,
+    "protein": 192,
+    "fiber": 22,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 74,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 24,
+    "saturatedFat": 26,
+    "addedSugar": 18,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Breakfast burritos with eggs, cheese, and sausage", "time": "06:30" },
+      { "name": "Protein bar and banana", "time": "10:00" },
+      { "name": "Grilled chicken with rice, beans, and guacamole", "time": "13:00" },
+      { "name": "Pork tenderloin with mashed potatoes and asparagus", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-05",
+    "calories": 3050,
+    "protein": 170,
+    "fiber": 26,
+    "plantVariety": 9,
+    "fermentedServings": 1,
+    "micronutrientScore": 80,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 18,
+    "saturatedFat": 20,
+    "addedSugar": 13,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Egg and avocado toast with fruit", "time": "07:00" },
+      { "name": "Turkey and cheese wrap with mixed greens", "time": "12:00" },
+      { "name": "Pre-workout energy balls and shake", "time": "15:00" },
+      { "name": "Grilled salmon with quinoa and roasted Brussels sprouts", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-06",
+    "calories": 3350,
+    "protein": 190,
+    "fiber": 23,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 76,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 22,
+    "saturatedFat": 24,
+    "addedSugar": 16,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Omelette with ham, cheese, and vegetables", "time": "06:30" },
+      { "name": "Chicken and rice meal prep container", "time": "12:30" },
+      { "name": "Whey protein shake with PB and oats", "time": "15:30" },
+      { "name": "Sirloin steak with baked potato and green beans", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-07",
+    "calories": 3200,
+    "protein": 182,
+    "fiber": 25,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 79,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 19,
+    "saturatedFat": 21,
+    "addedSugar": 14,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Scrambled eggs with smoked turkey and whole wheat toast", "time": "06:45" },
+      { "name": "Seared tuna with rice and edamame", "time": "12:00" },
+      { "name": "Post-workout shake with creatine", "time": "16:00" },
+      { "name": "Chicken stir-fry with vegetables and brown rice", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-08",
+    "calories": 2900,
+    "protein": 162,
+    "fiber": 28,
+    "plantVariety": 10,
+    "fermentedServings": 1,
+    "micronutrientScore": 83,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 16,
+    "saturatedFat": 18,
+    "addedSugar": 11,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Greek yogurt with honey, nuts, and oats", "time": "07:00" },
+      { "name": "Grilled chicken Caesar salad with extra chicken", "time": "12:30" },
+      { "name": "Baked cod with sweet potato and mixed vegetables", "time": "18:30" },
+      { "name": "Casein protein pudding", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-03-09",
+    "calories": 3150,
+    "protein": 176,
+    "fiber": 24,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 78,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 20,
+    "saturatedFat": 22,
+    "addedSugar": 15,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Protein pancakes with maple syrup and berries", "time": "07:00" },
+      { "name": "Turkey meatballs with whole wheat pasta", "time": "12:30" },
+      { "name": "Protein bar", "time": "15:30" },
+      { "name": "Grilled chicken with jasmine rice and stir-fried vegetables", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-03-10",
+    "calories": 3450,
+    "protein": 198,
+    "fiber": 21,
+    "plantVariety": 6,
+    "fermentedServings": 0,
+    "micronutrientScore": 73,
+    "glycemicSpikes": 4,
+    "ultraprocessedPercent": 25,
+    "saturatedFat": 27,
+    "addedSugar": 19,
+    "alcohol": 0,
+    "meals": [
+      { "name": "5-egg scramble with cheese and sausage patties", "time": "06:30" },
+      { "name": "Mass gainer shake", "time": "10:00" },
+      { "name": "Double chicken breast with rice and broccoli", "time": "13:00" },
+      { "name": "Ground beef with pasta and garlic bread", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-11",
+    "calories": 3000,
+    "protein": 168,
+    "fiber": 27,
+    "plantVariety": 9,
+    "fermentedServings": 1,
+    "micronutrientScore": 81,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 17,
+    "saturatedFat": 19,
+    "addedSugar": 12,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Overnight protein oats with chia seeds", "time": "06:45" },
+      { "name": "Grilled fish tacos with avocado and slaw", "time": "12:00" },
+      { "name": "Chicken and vegetable soup with whole grain bread", "time": "18:30" },
+      { "name": "Cottage cheese with pineapple", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-03-12",
+    "calories": 3300,
+    "protein": 186,
+    "fiber": 23,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 75,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 23,
+    "saturatedFat": 25,
+    "addedSugar": 17,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Breakfast burrito with eggs, beans, and cheese", "time": "06:30" },
+      { "name": "Grilled chicken with sweet potato and spinach", "time": "12:30" },
+      { "name": "Whey protein with rice cakes and almond butter", "time": "15:30" },
+      { "name": "Teriyaki salmon with white rice and bok choy", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-03-13",
+    "calories": 2850,
+    "protein": 158,
+    "fiber": 29,
+    "plantVariety": 10,
+    "fermentedServings": 2,
+    "micronutrientScore": 84,
+    "glycemicSpikes": 1,
+    "ultraprocessedPercent": 15,
+    "saturatedFat": 17,
+    "addedSugar": 10,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Smoothie with kale, banana, protein, and flaxseed", "time": "07:00" },
+      { "name": "Lentil and chicken stew with crusty bread", "time": "12:30" },
+      { "name": "Grilled halibut with roasted root vegetables", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-14",
+    "calories": 3400,
+    "protein": 194,
+    "fiber": 22,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 74,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 24,
+    "saturatedFat": 26,
+    "addedSugar": 18,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Egg white scramble with turkey bacon and oatmeal", "time": "06:30" },
+      { "name": "Chicken breast with rice and avocado", "time": "12:00" },
+      { "name": "Protein shake and energy bar", "time": "15:00" },
+      { "name": "Lean beef meatballs with spaghetti and side salad", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-15",
+    "calories": 3100,
+    "protein": 174,
+    "fiber": 26,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 79,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 19,
+    "saturatedFat": 21,
+    "addedSugar": 14,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Protein smoothie with spinach and oats", "time": "07:00" },
+      { "name": "Grilled shrimp with couscous and vegetables", "time": "12:30" },
+      { "name": "Turkey and cheese sandwich on whole wheat", "time": "15:30" },
+      { "name": "Baked chicken breast with wild rice and asparagus", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-16",
+    "calories": 3250,
+    "protein": 184,
+    "fiber": 24,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 76,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 22,
+    "saturatedFat": 24,
+    "addedSugar": 16,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Scrambled eggs with ham and cheese on English muffin", "time": "06:30" },
+      { "name": "Double portion chicken stir-fry with rice noodles", "time": "12:30" },
+      { "name": "Protein shake with creatine", "time": "16:00" },
+      { "name": "Pork chops with sweet potato mash and green beans", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-03-17",
+    "calories": 2950,
+    "protein": 165,
+    "fiber": 27,
+    "plantVariety": 9,
+    "fermentedServings": 1,
+    "micronutrientScore": 80,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 17,
+    "saturatedFat": 19,
+    "addedSugar": 12,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Steel-cut oats with protein powder and walnuts", "time": "06:45" },
+      { "name": "Salmon and avocado poke bowl", "time": "12:00" },
+      { "name": "Grilled chicken with roasted cauliflower and quinoa", "time": "18:30" },
+      { "name": "Greek yogurt with berries", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-03-18",
+    "calories": 3350,
+    "protein": 192,
+    "fiber": 22,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 75,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 23,
+    "saturatedFat": 25,
+    "addedSugar": 17,
+    "alcohol": 0,
+    "meals": [
+      { "name": "4-egg omelette with turkey, peppers, and onions", "time": "06:30" },
+      { "name": "Chicken and rice meal prep with broccoli", "time": "12:30" },
+      { "name": "Post-workout shake with banana", "time": "16:00" },
+      { "name": "Grilled flank steak with roasted potatoes", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-19",
+    "calories": 3050,
+    "protein": 172,
+    "fiber": 25,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 79,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 18,
+    "saturatedFat": 20,
+    "addedSugar": 13,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Cottage cheese pancakes with mixed fruit", "time": "07:00" },
+      { "name": "Grilled chicken with black beans, rice, and peppers", "time": "12:30" },
+      { "name": "Baked mahi-mahi with couscous and steamed vegetables", "time": "18:30" },
+      { "name": "Protein pudding", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-03-20",
+    "calories": 3200,
+    "protein": 180,
+    "fiber": 24,
+    "plantVariety": 8,
+    "fermentedServings": 1,
+    "micronutrientScore": 78,
+    "glycemicSpikes": 3,
+    "ultraprocessedPercent": 20,
+    "saturatedFat": 22,
+    "addedSugar": 15,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Breakfast bowl with eggs, sausage, and oats", "time": "06:30" },
+      { "name": "Turkey burger with sweet potato fries", "time": "12:00" },
+      { "name": "Protein shake with almond butter", "time": "15:30" },
+      { "name": "Grilled chicken thighs with rice pilaf and broccoli", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-03-21",
+    "calories": 3150,
+    "protein": 178,
+    "fiber": 26,
+    "plantVariety": 9,
+    "fermentedServings": 1,
+    "micronutrientScore": 80,
+    "glycemicSpikes": 2,
+    "ultraprocessedPercent": 18,
+    "saturatedFat": 21,
+    "addedSugar": 14,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Protein oatmeal with egg whites and blueberries", "time": "06:45" },
+      { "name": "Grilled salmon with brown rice and green beans", "time": "12:30" },
+      { "name": "Pre-workout snack: rice cakes with turkey", "time": "15:00" },
+      { "name": "Lean beef stir-fry with vegetables and noodles", "time": "18:30" }
+    ]
+  }
+]

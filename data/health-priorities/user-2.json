@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hp-2-1",
+    "category": "biomarker",
+    "title": "Manage Blood Sugar",
+    "recommendation": "Your fasting glucose is at 112 mg/dL and your HbA1c is 5.9%, placing you firmly in the pre-diabetic range. Given your family history and current metabolic score, this needs to be our top priority. I want you to limit refined carbohydrates, aim for under 30g of added sugar daily, and take a 15-minute walk after each meal to blunt glucose spikes. We'll recheck these markers in 8 weeks.",
+    "targetMetric": "Fasting Glucose",
+    "targetValue": 90,
+    "currentValue": 112,
+    "unit": "mg/dL",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-2-2",
+    "category": "sleep",
+    "title": "Improve Sleep Duration",
+    "recommendation": "You're averaging only 5.4 hours of sleep per night, which is significantly below the 7-9 hours recommended for your age group. Chronic short sleep is a major driver of insulin resistance, elevated cortisol, and accelerated biological aging -- all of which we're seeing in your results. Make sleep non-negotiable: set a hard boundary on work by 9pm and target a lights-out time of 10:30pm.",
+    "targetMetric": "Sleep Duration",
+    "targetValue": 7.5,
+    "currentValue": 5.4,
+    "unit": "hours",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-2-3",
+    "category": "activity",
+    "title": "Increase Daily Activity",
+    "recommendation": "Your daily step count is averaging around 3,800, and you're spending upwards of 11 hours sedentary. This level of inactivity is compounding your metabolic concerns. Start with a target of 7,500 steps daily and try to break up prolonged sitting every 45 minutes. Even standing meetings or walking calls can make a meaningful difference over time.",
+    "targetMetric": "Daily Steps",
+    "targetValue": 7500,
+    "currentValue": 3800,
+    "unit": "steps",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-2-4",
+    "category": "stress",
+    "title": "Reduce Cortisol",
+    "recommendation": "Your morning cortisol is elevated at 28 mcg/dL and your diurnal cortisol curve is flattened, which is consistent with chronic stress. This is directly contributing to your sleep difficulties and blood sugar dysregulation. I'd recommend a structured stress-reduction practice -- guided meditation for 10-15 minutes daily, and consider working with a therapist on cognitive behavioral strategies for work-related stress.",
+    "targetMetric": "Morning Cortisol",
+    "targetValue": 18,
+    "currentValue": 28,
+    "unit": "mcg/dL",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-2-5",
+    "category": "biomarker",
+    "title": "Balance Thyroid",
+    "recommendation": "Your TSH is mildly elevated at 4.8 mIU/L with free T4 on the lower end of normal. This subclinical hypothyroid pattern could be contributing to your fatigue and metabolic slowdown. Before considering medication, let's optimize your selenium and iodine intake, address your sleep and stress levels, and retest in 6 weeks. If TSH continues to trend upward, we may need to discuss levothyroxine.",
+    "targetMetric": "TSH",
+    "targetValue": 2.5,
+    "currentValue": 4.8,
+    "unit": "mIU/L",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  }
+]

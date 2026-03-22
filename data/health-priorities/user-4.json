@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hp-4-1",
+    "category": "biomarker",
+    "title": "Support Bone Health",
+    "recommendation": "Your DEXA scan shows a T-score of -1.4 at the lumbar spine, which places you in the osteopenia range. Given your age and hormonal status, this is a priority we need to address proactively before further bone density loss occurs. I'm recommending 1,200mg of calcium daily split between diet and supplementation, along with Vitamin K2 (100mcg MK-7) to ensure proper calcium utilization. We'll repeat the DEXA in 12 months.",
+    "targetMetric": "Bone Density T-Score",
+    "targetValue": -0.5,
+    "currentValue": -1.4,
+    "unit": "T-score",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-4-2",
+    "category": "biomarker",
+    "title": "Hormone Balance Support",
+    "recommendation": "Your estradiol has dropped to 35 pg/mL and your FSH is elevated at 62 mIU/mL, consistent with the perimenopausal transition. These shifts are contributing to your sleep disruptions, mood changes, and bone density concerns. I'd like to discuss hormone replacement therapy options at our next visit. In the meantime, phytoestrogen-rich foods like flaxseed and fermented soy may provide some symptom relief.",
+    "targetMetric": "Estradiol",
+    "targetValue": 80,
+    "currentValue": 35,
+    "unit": "pg/mL",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-4-3",
+    "category": "activity",
+    "title": "Increase Weight-Bearing Exercise",
+    "recommendation": "To directly support your bone health, I need you to incorporate weight-bearing and resistance exercises at least 3 times per week. Focus on compound movements like squats, deadlifts, and lunges -- start with bodyweight or light weights and progress gradually. Impact exercises such as brisk walking or light jogging are also beneficial for stimulating bone remodeling in the hips and spine.",
+    "targetMetric": "Strength Sessions",
+    "targetValue": 3,
+    "currentValue": 1,
+    "unit": "sessions/week",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-4-4",
+    "category": "nutrition",
+    "title": "Optimize Vitamin D",
+    "recommendation": "Your Vitamin D level is at 31 ng/mL, which while technically sufficient, is suboptimal given your bone health concerns. For someone in your situation, I'd like to see levels between 50-60 ng/mL to maximize calcium absorption and bone metabolism. Supplement with 4,000 IU of Vitamin D3 daily and try to get regular sun exposure during midday hours.",
+    "targetMetric": "Vitamin D",
+    "targetValue": 55,
+    "currentValue": 31,
+    "unit": "ng/mL",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-4-5",
+    "category": "stress",
+    "title": "Stress Management",
+    "recommendation": "Your stress markers are relatively well-managed, but the hormonal fluctuations of perimenopause can amplify your stress response unpredictably. I recommend establishing a regular yoga or tai chi practice 2-3 times per week, which has strong evidence for both stress reduction and bone health benefits. Journaling or brief breathing exercises can also help manage the emotional variability that often accompanies this transition.",
+    "priority": "low",
+    "createdAt": "2026-03-01T10:00:00Z"
+  }
+]

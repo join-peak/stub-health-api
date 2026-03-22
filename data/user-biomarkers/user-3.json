@@ -1,0 +1,1274 @@
+[
+  {
+    "biomarkerId": "hdl_cholesterol",
+    "name": "HDL Cholesterol",
+    "category": "heart",
+    "value": 68,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 60,
+        "max": 100
+      },
+      "good": {
+        "min": 40,
+        "max": 59
+      },
+      "improve": {
+        "min": 0,
+        "max": 39
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "ldl_cholesterol",
+    "name": "LDL Cholesterol",
+    "category": "heart",
+    "value": 82,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 99
+      },
+      "good": {
+        "min": 100,
+        "max": 129
+      },
+      "improve": {
+        "min": 130,
+        "max": 300
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "total_cholesterol",
+    "name": "Total Cholesterol",
+    "category": "heart",
+    "value": 172,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 199
+      },
+      "good": {
+        "min": 200,
+        "max": 239
+      },
+      "improve": {
+        "min": 240,
+        "max": 400
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "triglycerides",
+    "name": "Triglycerides",
+    "category": "heart",
+    "value": 65,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 99
+      },
+      "good": {
+        "min": 100,
+        "max": 149
+      },
+      "improve": {
+        "min": 150,
+        "max": 500
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "apolipoprotein_b",
+    "name": "Apolipoprotein B",
+    "category": "heart",
+    "value": 68,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 79
+      },
+      "good": {
+        "min": 80,
+        "max": 99
+      },
+      "improve": {
+        "min": 100,
+        "max": 200
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "hs_crp",
+    "name": "hs-CRP",
+    "category": "heart",
+    "value": 0.5,
+    "unit": "mg/L",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 0.9
+      },
+      "good": {
+        "min": 1.0,
+        "max": 2.9
+      },
+      "improve": {
+        "min": 3.0,
+        "max": 10.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "homocysteine",
+    "name": "Homocysteine",
+    "category": "heart",
+    "value": 7.2,
+    "unit": "umol/L",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 7.9
+      },
+      "good": {
+        "min": 8.0,
+        "max": 11.9
+      },
+      "improve": {
+        "min": 12.0,
+        "max": 30.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "alt",
+    "name": "ALT",
+    "category": "liver",
+    "value": 20,
+    "unit": "U/L",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 25
+      },
+      "good": {
+        "min": 26,
+        "max": 35
+      },
+      "improve": {
+        "min": 36,
+        "max": 100
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "ast",
+    "name": "AST",
+    "category": "liver",
+    "value": 22,
+    "unit": "U/L",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 25
+      },
+      "good": {
+        "min": 26,
+        "max": 35
+      },
+      "improve": {
+        "min": 36,
+        "max": 100
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "ggt",
+    "name": "GGT",
+    "category": "liver",
+    "value": 18,
+    "unit": "U/L",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 25
+      },
+      "good": {
+        "min": 26,
+        "max": 45
+      },
+      "improve": {
+        "min": 46,
+        "max": 150
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "albumin",
+    "name": "Albumin",
+    "category": "liver",
+    "value": 4.8,
+    "unit": "g/dL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 4.2,
+        "max": 5.5
+      },
+      "good": {
+        "min": 3.5,
+        "max": 4.1
+      },
+      "improve": {
+        "min": 0,
+        "max": 3.4
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "bilirubin_total",
+    "name": "Bilirubin Total",
+    "category": "liver",
+    "value": 0.6,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 0.3,
+        "max": 1.0
+      },
+      "good": {
+        "min": 0.1,
+        "max": 1.2
+      },
+      "improve": {
+        "min": 0,
+        "max": 3.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "alkaline_phosphatase",
+    "name": "Alkaline Phosphatase",
+    "category": "liver",
+    "value": 55,
+    "unit": "U/L",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 44,
+        "max": 100
+      },
+      "good": {
+        "min": 35,
+        "max": 115
+      },
+      "improve": {
+        "min": 0,
+        "max": 200
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "omega3_index",
+    "name": "Omega-3 Index",
+    "category": "brain",
+    "value": 6.8,
+    "unit": "%",
+    "status": "good",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 8.0,
+        "max": 12.0
+      },
+      "good": {
+        "min": 5.5,
+        "max": 7.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 5.4
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "vitamin_b12",
+    "name": "Vitamin B12",
+    "category": "brain",
+    "value": 550,
+    "unit": "pg/mL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 500,
+        "max": 1500
+      },
+      "good": {
+        "min": 300,
+        "max": 499
+      },
+      "improve": {
+        "min": 0,
+        "max": 299
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "folate",
+    "name": "Folate",
+    "category": "brain",
+    "value": 15.8,
+    "unit": "ng/mL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 12.0,
+        "max": 40.0
+      },
+      "good": {
+        "min": 5.0,
+        "max": 11.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 4.9
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "magnesium_rbc",
+    "name": "RBC Magnesium",
+    "category": "brain",
+    "value": 5.4,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 5.2,
+        "max": 7.0
+      },
+      "good": {
+        "min": 4.2,
+        "max": 5.1
+      },
+      "improve": {
+        "min": 0,
+        "max": 4.1
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "bdnf",
+    "name": "BDNF",
+    "category": "brain",
+    "value": 18.5,
+    "unit": "ng/mL",
+    "status": "good",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 20.0,
+        "max": 40.0
+      },
+      "good": {
+        "min": 12.0,
+        "max": 19.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 11.9
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "creatinine",
+    "name": "Creatinine",
+    "category": "kidney",
+    "value": 1.05,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 0.7,
+        "max": 1.2
+      },
+      "good": {
+        "min": 0.5,
+        "max": 1.4
+      },
+      "improve": {
+        "min": 0,
+        "max": 3.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "bun",
+    "name": "BUN",
+    "category": "kidney",
+    "value": 16,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 7,
+        "max": 18
+      },
+      "good": {
+        "min": 5,
+        "max": 22
+      },
+      "improve": {
+        "min": 0,
+        "max": 50
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "egfr",
+    "name": "eGFR",
+    "category": "kidney",
+    "value": 112,
+    "unit": "mL/min",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 90,
+        "max": 120
+      },
+      "good": {
+        "min": 60,
+        "max": 89
+      },
+      "improve": {
+        "min": 0,
+        "max": 59
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "uric_acid",
+    "name": "Uric Acid",
+    "category": "kidney",
+    "value": 4.2,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 5.5
+      },
+      "good": {
+        "min": 5.6,
+        "max": 6.9
+      },
+      "improve": {
+        "min": 7.0,
+        "max": 12.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "cystatin_c",
+    "name": "Cystatin C",
+    "category": "kidney",
+    "value": 0.68,
+    "unit": "mg/L",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 0.79
+      },
+      "good": {
+        "min": 0.8,
+        "max": 0.99
+      },
+      "improve": {
+        "min": 1.0,
+        "max": 3.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "testosterone_total",
+    "name": "Total Testosterone",
+    "category": "hormones",
+    "value": 420,
+    "unit": "ng/dL",
+    "status": "good",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 500,
+        "max": 900
+      },
+      "good": {
+        "min": 300,
+        "max": 499
+      },
+      "improve": {
+        "min": 0,
+        "max": 299
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "free_testosterone",
+    "name": "Free Testosterone",
+    "category": "hormones",
+    "value": 7.5,
+    "unit": "pg/mL",
+    "status": "good",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 9.0,
+        "max": 25.0
+      },
+      "good": {
+        "min": 5.0,
+        "max": 8.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 4.9
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "cortisol",
+    "name": "Cortisol AM",
+    "category": "hormones",
+    "value": 21.0,
+    "unit": "ug/dL",
+    "status": "improve",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 10.0,
+        "max": 15.0
+      },
+      "good": {
+        "min": 6.0,
+        "max": 20.0
+      },
+      "improve": {
+        "min": 0,
+        "max": 35.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "dhea_s",
+    "name": "DHEA-S",
+    "category": "hormones",
+    "value": 280,
+    "unit": "ug/dL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 250,
+        "max": 500
+      },
+      "good": {
+        "min": 150,
+        "max": 249
+      },
+      "improve": {
+        "min": 0,
+        "max": 149
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "tsh",
+    "name": "TSH",
+    "category": "hormones",
+    "value": 1.8,
+    "unit": "mIU/L",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 1.0,
+        "max": 2.5
+      },
+      "good": {
+        "min": 0.5,
+        "max": 4.0
+      },
+      "improve": {
+        "min": 0,
+        "max": 10.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "free_t3",
+    "name": "Free T3",
+    "category": "hormones",
+    "value": 3.5,
+    "unit": "pg/mL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 3.0,
+        "max": 4.0
+      },
+      "good": {
+        "min": 2.3,
+        "max": 4.5
+      },
+      "improve": {
+        "min": 0,
+        "max": 8.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "free_t4",
+    "name": "Free T4",
+    "category": "hormones",
+    "value": 1.2,
+    "unit": "ng/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 1.0,
+        "max": 1.5
+      },
+      "good": {
+        "min": 0.8,
+        "max": 1.7
+      },
+      "improve": {
+        "min": 0,
+        "max": 3.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "fasting_glucose",
+    "name": "Fasting Glucose",
+    "category": "metabolism",
+    "value": 78,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 70,
+        "max": 85
+      },
+      "good": {
+        "min": 86,
+        "max": 99
+      },
+      "improve": {
+        "min": 100,
+        "max": 200
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "hba1c",
+    "name": "HbA1c",
+    "category": "metabolism",
+    "value": 4.9,
+    "unit": "%",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 5.2
+      },
+      "good": {
+        "min": 5.3,
+        "max": 5.6
+      },
+      "improve": {
+        "min": 5.7,
+        "max": 10.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "fasting_insulin",
+    "name": "Fasting Insulin",
+    "category": "metabolism",
+    "value": 3.8,
+    "unit": "uIU/mL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 2.0,
+        "max": 5.0
+      },
+      "good": {
+        "min": 5.1,
+        "max": 8.0
+      },
+      "improve": {
+        "min": 8.1,
+        "max": 30.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "adiponectin",
+    "name": "Adiponectin",
+    "category": "metabolism",
+    "value": 12.5,
+    "unit": "ug/mL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 10.0,
+        "max": 30.0
+      },
+      "good": {
+        "min": 5.0,
+        "max": 9.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 4.9
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "leptin",
+    "name": "Leptin",
+    "category": "metabolism",
+    "value": 3.2,
+    "unit": "ng/mL",
+    "status": "optimal",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 5.0
+      },
+      "good": {
+        "min": 5.1,
+        "max": 10.0
+      },
+      "improve": {
+        "min": 10.1,
+        "max": 50.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "iron_serum",
+    "name": "Serum Iron",
+    "category": "metabolism",
+    "value": 88,
+    "unit": "ug/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 60,
+        "max": 170
+      },
+      "good": {
+        "min": 40,
+        "max": 200
+      },
+      "improve": {
+        "min": 0,
+        "max": 300
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "vitamin_d",
+    "name": "Vitamin D",
+    "category": "immunity",
+    "value": 24,
+    "unit": "ng/mL",
+    "status": "improve",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 50,
+        "max": 80
+      },
+      "good": {
+        "min": 30,
+        "max": 49
+      },
+      "improve": {
+        "min": 0,
+        "max": 29
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "zinc",
+    "name": "Zinc",
+    "category": "immunity",
+    "value": 58,
+    "unit": "ug/dL",
+    "status": "improve",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 80,
+        "max": 120
+      },
+      "good": {
+        "min": 60,
+        "max": 79
+      },
+      "improve": {
+        "min": 0,
+        "max": 59
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "wbc",
+    "name": "White Blood Cells",
+    "category": "immunity",
+    "value": 3.8,
+    "unit": "K/uL",
+    "status": "good",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 4.5,
+        "max": 6.5
+      },
+      "good": {
+        "min": 3.5,
+        "max": 8.0
+      },
+      "improve": {
+        "min": 0,
+        "max": 20.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "neutrophil_lymphocyte_ratio",
+    "name": "NLR",
+    "category": "immunity",
+    "value": 2.2,
+    "unit": "ratio",
+    "status": "good",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 1.5
+      },
+      "good": {
+        "min": 1.6,
+        "max": 2.5
+      },
+      "improve": {
+        "min": 2.6,
+        "max": 10.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "igf1",
+    "name": "IGF-1",
+    "category": "immunity",
+    "value": 230,
+    "unit": "ng/mL",
+    "status": "good",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 120,
+        "max": 200
+      },
+      "good": {
+        "min": 80,
+        "max": 250
+      },
+      "improve": {
+        "min": 0,
+        "max": 400
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "vitamin_c",
+    "name": "Vitamin C",
+    "category": "skin",
+    "value": 1.5,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 1.0,
+        "max": 2.0
+      },
+      "good": {
+        "min": 0.6,
+        "max": 0.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 0.5
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "vitamin_e",
+    "name": "Vitamin E",
+    "category": "skin",
+    "value": 14.2,
+    "unit": "mg/L",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 12.0,
+        "max": 20.0
+      },
+      "good": {
+        "min": 8.0,
+        "max": 11.9
+      },
+      "improve": {
+        "min": 0,
+        "max": 7.9
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "selenium",
+    "name": "Selenium",
+    "category": "skin",
+    "value": 125,
+    "unit": "ug/L",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 110,
+        "max": 150
+      },
+      "good": {
+        "min": 70,
+        "max": 180
+      },
+      "improve": {
+        "min": 0,
+        "max": 300
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "copper",
+    "name": "Copper",
+    "category": "skin",
+    "value": 98,
+    "unit": "ug/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 80,
+        "max": 120
+      },
+      "good": {
+        "min": 60,
+        "max": 140
+      },
+      "improve": {
+        "min": 0,
+        "max": 250
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "calcium",
+    "name": "Calcium",
+    "category": "bones",
+    "value": 9.6,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 9.0,
+        "max": 10.0
+      },
+      "good": {
+        "min": 8.5,
+        "max": 10.5
+      },
+      "improve": {
+        "min": 0,
+        "max": 14.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "vitamin_k2",
+    "name": "Vitamin K2",
+    "category": "bones",
+    "value": 2.2,
+    "unit": "ng/mL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 1.5,
+        "max": 5.0
+      },
+      "good": {
+        "min": 0.8,
+        "max": 1.4
+      },
+      "improve": {
+        "min": 0,
+        "max": 0.7
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "phosphorus",
+    "name": "Phosphorus",
+    "category": "bones",
+    "value": 3.8,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "middle_is_optimal",
+    "ranges": {
+      "optimal": {
+        "min": 3.0,
+        "max": 4.0
+      },
+      "good": {
+        "min": 2.5,
+        "max": 4.5
+      },
+      "improve": {
+        "min": 0,
+        "max": 8.0
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "osteocalcin",
+    "name": "Osteocalcin",
+    "category": "bones",
+    "value": 25,
+    "unit": "ng/mL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 15,
+        "max": 40
+      },
+      "good": {
+        "min": 8,
+        "max": 14
+      },
+      "improve": {
+        "min": 0,
+        "max": 7
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "zonulin",
+    "name": "Zonulin",
+    "category": "gut",
+    "value": 42,
+    "unit": "ng/mL",
+    "status": "good",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 35
+      },
+      "good": {
+        "min": 36,
+        "max": 60
+      },
+      "improve": {
+        "min": 61,
+        "max": 150
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "calprotectin",
+    "name": "Calprotectin",
+    "category": "gut",
+    "value": 30,
+    "unit": "ug/g",
+    "status": "good",
+    "direction": "lower_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 0,
+        "max": 25
+      },
+      "good": {
+        "min": 26,
+        "max": 50
+      },
+      "improve": {
+        "min": 51,
+        "max": 250
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "secretory_iga",
+    "name": "Secretory IgA",
+    "category": "gut",
+    "value": 65,
+    "unit": "mg/dL",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 60,
+        "max": 200
+      },
+      "good": {
+        "min": 30,
+        "max": 59
+      },
+      "improve": {
+        "min": 0,
+        "max": 29
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  },
+  {
+    "biomarkerId": "pancreatic_elastase",
+    "name": "Pancreatic Elastase",
+    "category": "gut",
+    "value": 480,
+    "unit": "ug/g",
+    "status": "optimal",
+    "direction": "higher_is_better",
+    "ranges": {
+      "optimal": {
+        "min": 400,
+        "max": 900
+      },
+      "good": {
+        "min": 200,
+        "max": 399
+      },
+      "improve": {
+        "min": 0,
+        "max": 199
+      }
+    },
+    "testedAt": "2026-03-01T08:00:00Z"
+  }
+]

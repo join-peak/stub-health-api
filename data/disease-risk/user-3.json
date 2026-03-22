@@ -1,0 +1,44 @@
+[
+  {
+    "disease": "Diabetes",
+    "relativeRisk": "60% lower than average",
+    "trend": "improving",
+    "sparklineData": [55, 52, 50, 48, 46, 44, 43, 42, 41, 40, 40, 40]
+  },
+  {
+    "disease": "Heart Disease",
+    "relativeRisk": "50% lower than average",
+    "trend": "stable",
+    "sparklineData": [52, 51, 50, 50, 50, 49, 50, 50, 49, 50, 50, 50]
+  },
+  {
+    "disease": "Dementia",
+    "relativeRisk": "45% lower than average",
+    "trend": "improving",
+    "sparklineData": [62, 60, 58, 57, 56, 56, 55, 55, 55, 54, 55, 55]
+  },
+  {
+    "disease": "Skin Cancer",
+    "relativeRisk": "10% lower than average",
+    "trend": "stable",
+    "sparklineData": [92, 91, 90, 91, 90, 90, 90, 90, 89, 90, 90, 90]
+  },
+  {
+    "disease": "Alzheimer's",
+    "relativeRisk": "50% lower than average",
+    "trend": "stable",
+    "sparklineData": [52, 51, 50, 50, 50, 50, 49, 50, 50, 50, 50, 50]
+  },
+  {
+    "disease": "Stroke",
+    "relativeRisk": "55% lower than average",
+    "trend": "improving",
+    "sparklineData": [52, 50, 48, 47, 46, 46, 45, 45, 45, 44, 45, 45]
+  },
+  {
+    "disease": "Colon Cancer",
+    "relativeRisk": "40% lower than average",
+    "trend": "stable",
+    "sparklineData": [62, 61, 60, 60, 60, 60, 59, 60, 60, 60, 60, 60]
+  }
+]

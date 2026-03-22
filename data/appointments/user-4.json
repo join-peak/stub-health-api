@@ -1,0 +1,47 @@
+[
+  {
+    "id": "apt-u4-001",
+    "type": "blood_draw",
+    "providerName": "Dr. Nadia Abboud",
+    "scheduledAt": "2026-02-28T08:00:00Z",
+    "location": "Peak Health Clinic, 321 Mediterranean Ln",
+    "status": "completed",
+    "notes": "Annual comprehensive blood panel including bone density markers"
+  },
+  {
+    "id": "apt-u4-002",
+    "type": "consultation",
+    "providerName": "Dr. Thomas Wright",
+    "scheduledAt": "2026-03-08T13:00:00Z",
+    "location": "Peak Health Clinic, 321 Mediterranean Ln",
+    "status": "completed",
+    "notes": "Review bone density results and vitamin D levels"
+  },
+  {
+    "id": "apt-u4-003",
+    "type": "consultation",
+    "providerName": "Dr. Nadia Abboud",
+    "scheduledAt": "2026-03-20T11:00:00Z",
+    "location": "Peak Health Clinic, 321 Mediterranean Ln",
+    "status": "cancelled",
+    "notes": "Cancelled - combined with upcoming follow-up"
+  },
+  {
+    "id": "apt-u4-004",
+    "type": "follow_up",
+    "providerName": "Dr. Thomas Wright",
+    "scheduledAt": "2026-04-02T10:30:00Z",
+    "location": "Peak Health Clinic, 321 Mediterranean Ln",
+    "status": "upcoming",
+    "notes": "Follow-up on bone health plan and cognitive screening"
+  },
+  {
+    "id": "apt-u4-005",
+    "type": "blood_draw",
+    "providerName": "Dr. Nadia Abboud",
+    "scheduledAt": "2026-04-18T08:00:00Z",
+    "location": "Peak Health Clinic, 321 Mediterranean Ln",
+    "status": "upcoming",
+    "notes": "Vitamin D and calcium recheck"
+  }
+]

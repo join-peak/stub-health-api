@@ -1,0 +1,548 @@
+[
+  {
+    "date": "2026-02-22",
+    "calories": 2100,
+    "protein": 58,
+    "fiber": 14,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 52,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 45,
+    "saturatedFat": 28,
+    "addedSugar": 32,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Frosted cereal with milk", "time": "08:00" },
+      { "name": "Microwave mac and cheese", "time": "12:30" },
+      { "name": "Frozen pizza with garlic bread", "time": "19:00" },
+      { "name": "Chips and salsa", "time": "21:30" }
+    ]
+  },
+  {
+    "date": "2026-02-23",
+    "calories": 1950,
+    "protein": 62,
+    "fiber": 16,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 55,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 42,
+    "saturatedFat": 26,
+    "addedSugar": 28,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Pop-Tarts and orange juice", "time": "07:45" },
+      { "name": "Fast food chicken sandwich with fries", "time": "12:00" },
+      { "name": "Spaghetti with jarred marinara and garlic bread", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-02-24",
+    "calories": 2200,
+    "protein": 55,
+    "fiber": 13,
+    "plantVariety": 3,
+    "fermentedServings": 0,
+    "micronutrientScore": 48,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 50,
+    "saturatedFat": 32,
+    "addedSugar": 38,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Breakfast burrito from drive-through", "time": "08:30" },
+      { "name": "Instant ramen with a soda", "time": "12:45" },
+      { "name": "Fried chicken tenders with mashed potatoes", "time": "19:00" },
+      { "name": "Cookies and milk", "time": "22:00" }
+    ]
+  },
+  {
+    "date": "2026-02-25",
+    "calories": 1800,
+    "protein": 65,
+    "fiber": 18,
+    "plantVariety": 6,
+    "fermentedServings": 0,
+    "micronutrientScore": 60,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 38,
+    "saturatedFat": 24,
+    "addedSugar": 25,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Scrambled eggs with white toast", "time": "07:30" },
+      { "name": "Deli sandwich with chips", "time": "12:30" },
+      { "name": "Rotisserie chicken with instant mashed potatoes", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-02-26",
+    "calories": 2300,
+    "protein": 52,
+    "fiber": 12,
+    "plantVariety": 3,
+    "fermentedServings": 0,
+    "micronutrientScore": 45,
+    "glycemicSpikes": 8,
+    "ultraprocessedPercent": 52,
+    "saturatedFat": 34,
+    "addedSugar": 40,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Donut and coffee with creamer", "time": "08:00" },
+      { "name": "Double cheeseburger meal with large soda", "time": "12:00" },
+      { "name": "Frozen lasagna", "time": "19:30" },
+      { "name": "Ice cream sandwich", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-02-27",
+    "calories": 2050,
+    "protein": 60,
+    "fiber": 15,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 54,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 44,
+    "saturatedFat": 27,
+    "addedSugar": 30,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Granola bar and banana", "time": "07:15" },
+      { "name": "Sub sandwich with chips and cookie", "time": "12:30" },
+      { "name": "Frozen stir-fry with white rice", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-02-28",
+    "calories": 2400,
+    "protein": 68,
+    "fiber": 14,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 50,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 48,
+    "saturatedFat": 30,
+    "addedSugar": 35,
+    "alcohol": 3,
+    "meals": [
+      { "name": "Pancakes with syrup and bacon", "time": "09:30" },
+      { "name": "Pepperoni pizza slices", "time": "13:00" },
+      { "name": "Nachos with cheese sauce", "time": "19:30" },
+      { "name": "Brownies", "time": "22:00" }
+    ]
+  },
+  {
+    "date": "2026-03-01",
+    "calories": 2150,
+    "protein": 56,
+    "fiber": 13,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 49,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 46,
+    "saturatedFat": 29,
+    "addedSugar": 33,
+    "alcohol": 2,
+    "meals": [
+      { "name": "Bagel with cream cheese and juice", "time": "09:00" },
+      { "name": "Chicken nuggets with honey mustard and fries", "time": "13:30" },
+      { "name": "Boxed macaroni and cheese with hot dogs", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "calories": 1900,
+    "protein": 64,
+    "fiber": 17,
+    "plantVariety": 6,
+    "fermentedServings": 0,
+    "micronutrientScore": 58,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 40,
+    "saturatedFat": 25,
+    "addedSugar": 26,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Oatmeal with brown sugar", "time": "07:30" },
+      { "name": "Turkey and cheese sandwich with pretzels", "time": "12:15" },
+      { "name": "Beef tacos with store-bought shells and canned beans", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-03",
+    "calories": 2250,
+    "protein": 54,
+    "fiber": 12,
+    "plantVariety": 3,
+    "fermentedServings": 0,
+    "micronutrientScore": 46,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 51,
+    "saturatedFat": 33,
+    "addedSugar": 37,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Cinnamon rolls and coffee", "time": "08:15" },
+      { "name": "Drive-through fish sandwich with fries", "time": "12:00" },
+      { "name": "Frozen chicken pot pie", "time": "19:00" },
+      { "name": "Candy bar", "time": "15:30" }
+    ]
+  },
+  {
+    "date": "2026-03-04",
+    "calories": 2000,
+    "protein": 66,
+    "fiber": 16,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 56,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 42,
+    "saturatedFat": 26,
+    "addedSugar": 28,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Toaster waffles with syrup", "time": "07:45" },
+      { "name": "Leftover pizza and a soda", "time": "12:30" },
+      { "name": "Grilled cheese sandwich with tomato soup", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-05",
+    "calories": 1850,
+    "protein": 70,
+    "fiber": 19,
+    "plantVariety": 6,
+    "fermentedServings": 0,
+    "micronutrientScore": 62,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 36,
+    "saturatedFat": 22,
+    "addedSugar": 22,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Yogurt cup with granola", "time": "07:00" },
+      { "name": "Chicken quesadilla with sour cream", "time": "12:30" },
+      { "name": "Pasta with meat sauce and garlic bread", "time": "19:00" }
+    ]
+  },
+  {
+    "date": "2026-03-06",
+    "calories": 2180,
+    "protein": 57,
+    "fiber": 13,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 50,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 47,
+    "saturatedFat": 30,
+    "addedSugar": 34,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Muffin and latte", "time": "08:00" },
+      { "name": "Burrito bowl from fast casual chain", "time": "12:15" },
+      { "name": "Frozen fish sticks with tater tots", "time": "18:45" },
+      { "name": "Oreos and milk", "time": "21:30" }
+    ]
+  },
+  {
+    "date": "2026-03-07",
+    "calories": 2350,
+    "protein": 62,
+    "fiber": 14,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 47,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 50,
+    "saturatedFat": 32,
+    "addedSugar": 38,
+    "alcohol": 4,
+    "meals": [
+      { "name": "Breakfast sandwich from cafe", "time": "09:00" },
+      { "name": "Fried chicken with biscuit and coleslaw", "time": "13:00" },
+      { "name": "Bar food: wings and loaded potato skins", "time": "20:00" },
+      { "name": "Late night pizza slice", "time": "23:00" }
+    ]
+  },
+  {
+    "date": "2026-03-08",
+    "calories": 2100,
+    "protein": 59,
+    "fiber": 15,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 53,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 44,
+    "saturatedFat": 28,
+    "addedSugar": 31,
+    "alcohol": 2,
+    "meals": [
+      { "name": "Cereal with milk and toast", "time": "08:30" },
+      { "name": "Corn dog with onion rings", "time": "12:30" },
+      { "name": "Hamburger Helper with canned vegetables", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-09",
+    "calories": 1950,
+    "protein": 63,
+    "fiber": 16,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 57,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 40,
+    "saturatedFat": 25,
+    "addedSugar": 27,
+    "alcohol": 0,
+    "meals": [
+      { "name": "English muffin with peanut butter", "time": "07:30" },
+      { "name": "Canned chili with crackers", "time": "12:00" },
+      { "name": "Breaded pork chops with instant rice", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-10",
+    "calories": 2200,
+    "protein": 55,
+    "fiber": 13,
+    "plantVariety": 3,
+    "fermentedServings": 0,
+    "micronutrientScore": 47,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 49,
+    "saturatedFat": 31,
+    "addedSugar": 36,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Sugary cereal with juice", "time": "07:45" },
+      { "name": "Hot dog with chips from food cart", "time": "12:00" },
+      { "name": "Frozen TV dinner", "time": "19:00" },
+      { "name": "Popcorn with butter", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-03-11",
+    "calories": 2050,
+    "protein": 67,
+    "fiber": 18,
+    "plantVariety": 6,
+    "fermentedServings": 0,
+    "micronutrientScore": 59,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 38,
+    "saturatedFat": 24,
+    "addedSugar": 24,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Scrambled eggs with cheese and toast", "time": "07:30" },
+      { "name": "Ham and swiss panini with soup", "time": "12:30" },
+      { "name": "Baked chicken drumsticks with boxed stuffing", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-12",
+    "calories": 2300,
+    "protein": 53,
+    "fiber": 12,
+    "plantVariety": 3,
+    "fermentedServings": 0,
+    "micronutrientScore": 44,
+    "glycemicSpikes": 8,
+    "ultraprocessedPercent": 55,
+    "saturatedFat": 35,
+    "addedSugar": 40,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Chocolate chip muffin and mocha", "time": "08:00" },
+      { "name": "Fried fish sandwich with tartar sauce and fries", "time": "12:00" },
+      { "name": "Frozen buffalo chicken pizza", "time": "19:30" },
+      { "name": "Gummy bears and soda", "time": "22:00" }
+    ]
+  },
+  {
+    "date": "2026-03-13",
+    "calories": 1900,
+    "protein": 61,
+    "fiber": 15,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 55,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 43,
+    "saturatedFat": 27,
+    "addedSugar": 29,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Instant oatmeal with brown sugar", "time": "07:15" },
+      { "name": "Microwave burrito and chips", "time": "12:30" },
+      { "name": "Sausage and peppers with white rice", "time": "18:45" }
+    ]
+  },
+  {
+    "date": "2026-03-14",
+    "calories": 2400,
+    "protein": 58,
+    "fiber": 13,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 46,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 52,
+    "saturatedFat": 34,
+    "addedSugar": 38,
+    "alcohol": 3,
+    "meals": [
+      { "name": "Drive-through breakfast platter", "time": "09:00" },
+      { "name": "Cheesesteak with onion rings", "time": "13:00" },
+      { "name": "Delivery Chinese food: orange chicken and fried rice", "time": "19:30" },
+      { "name": "Slice of cake", "time": "21:30" }
+    ]
+  },
+  {
+    "date": "2026-03-15",
+    "calories": 2150,
+    "protein": 60,
+    "fiber": 14,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 51,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 46,
+    "saturatedFat": 29,
+    "addedSugar": 32,
+    "alcohol": 2,
+    "meals": [
+      { "name": "Bacon egg and cheese on a roll", "time": "08:30" },
+      { "name": "Chicken tenders with ranch and fries", "time": "12:30" },
+      { "name": "Frozen ravioli with jarred sauce", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-16",
+    "calories": 1850,
+    "protein": 72,
+    "fiber": 20,
+    "plantVariety": 7,
+    "fermentedServings": 0,
+    "micronutrientScore": 63,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 35,
+    "saturatedFat": 22,
+    "addedSugar": 20,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Eggs with toast and fruit", "time": "07:30" },
+      { "name": "Chicken salad wrap", "time": "12:00" },
+      { "name": "Baked ziti with side salad", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-17",
+    "calories": 2100,
+    "protein": 56,
+    "fiber": 14,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 52,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 45,
+    "saturatedFat": 28,
+    "addedSugar": 30,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Toaster strudel and juice", "time": "07:45" },
+      { "name": "Cafeteria meatloaf with mashed potatoes", "time": "12:30" },
+      { "name": "Frozen chicken alfredo", "time": "19:00" },
+      { "name": "Chips ahoy cookies", "time": "21:00" }
+    ]
+  },
+  {
+    "date": "2026-03-18",
+    "calories": 2250,
+    "protein": 58,
+    "fiber": 13,
+    "plantVariety": 3,
+    "fermentedServings": 0,
+    "micronutrientScore": 47,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 50,
+    "saturatedFat": 32,
+    "addedSugar": 35,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Gas station breakfast sandwich", "time": "08:00" },
+      { "name": "Wendy's combo meal", "time": "12:00" },
+      { "name": "Frozen fried shrimp with french fries", "time": "19:00" },
+      { "name": "Ben and Jerry's pint", "time": "22:00" }
+    ]
+  },
+  {
+    "date": "2026-03-19",
+    "calories": 1950,
+    "protein": 65,
+    "fiber": 16,
+    "plantVariety": 5,
+    "fermentedServings": 0,
+    "micronutrientScore": 56,
+    "glycemicSpikes": 5,
+    "ultraprocessedPercent": 41,
+    "saturatedFat": 26,
+    "addedSugar": 27,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Bagel with butter and coffee", "time": "07:30" },
+      { "name": "Subway footlong with chips", "time": "12:15" },
+      { "name": "Pork chops with canned corn and rolls", "time": "18:30" }
+    ]
+  },
+  {
+    "date": "2026-03-20",
+    "calories": 2100,
+    "protein": 60,
+    "fiber": 15,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 53,
+    "glycemicSpikes": 6,
+    "ultraprocessedPercent": 44,
+    "saturatedFat": 28,
+    "addedSugar": 31,
+    "alcohol": 0,
+    "meals": [
+      { "name": "Frosted flakes with milk", "time": "07:45" },
+      { "name": "Burrito from Chipotle", "time": "12:30" },
+      { "name": "Stouffer's frozen meal", "time": "19:00" },
+      { "name": "Trail mix with M&Ms", "time": "15:00" }
+    ]
+  },
+  {
+    "date": "2026-03-21",
+    "calories": 2350,
+    "protein": 63,
+    "fiber": 14,
+    "plantVariety": 4,
+    "fermentedServings": 0,
+    "micronutrientScore": 48,
+    "glycemicSpikes": 7,
+    "ultraprocessedPercent": 48,
+    "saturatedFat": 31,
+    "addedSugar": 36,
+    "alcohol": 3,
+    "meals": [
+      { "name": "Waffle House breakfast", "time": "09:00" },
+      { "name": "Double bacon cheeseburger with onion rings", "time": "13:00" },
+      { "name": "Delivery pad thai with spring rolls", "time": "19:30" },
+      { "name": "Cookies and beer", "time": "22:00" }
+    ]
+  }
+]

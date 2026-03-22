@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hp-1-1",
+    "category": "biomarker",
+    "title": "Lower LDL",
+    "recommendation": "Your LDL cholesterol is currently at 158 mg/dL, which puts you in an elevated risk category for cardiovascular events. I'd recommend increasing your soluble fiber intake, reducing saturated fat to under 7% of daily calories, and incorporating 30 minutes of moderate cardio at least five days a week. We should retest in 90 days to assess whether dietary changes alone are sufficient or if we need to consider statin therapy.",
+    "targetMetric": "LDL Cholesterol",
+    "targetValue": 100,
+    "currentValue": 158,
+    "unit": "mg/dL",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-1-2",
+    "category": "biomarker",
+    "title": "Improve Gut Health",
+    "recommendation": "Your gut microbiome diversity score is notably low, and we're seeing markers of intestinal permeability in your bloodwork. I'd like you to start incorporating a diverse range of fermented foods daily -- kimchi, kefir, or sauerkraut -- alongside a prebiotic fiber supplement. Let's also reduce processed food intake and consider a targeted probiotic protocol for the next 12 weeks.",
+    "targetMetric": "Gut Microbiome Diversity",
+    "targetValue": 75,
+    "currentValue": 32,
+    "unit": "score",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-1-3",
+    "category": "nutrition",
+    "title": "Increase Omega-3",
+    "recommendation": "Your Omega-3 Index is at 4.2%, which is well below the optimal range of 8-12%. This is a significant contributor to your elevated cardiovascular risk alongside your LDL levels. I recommend adding 2-3 servings of fatty fish per week such as wild salmon or sardines, and supplementing with 2g of high-quality EPA/DHA fish oil daily.",
+    "targetMetric": "Omega-3 Index",
+    "targetValue": 8.0,
+    "currentValue": 4.2,
+    "unit": "%",
+    "priority": "high",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-1-4",
+    "category": "sleep",
+    "title": "Improve Sleep Consistency",
+    "recommendation": "Your sleep data shows a highly variable bedtime with a standard deviation of 97 minutes across the week. While your total sleep duration is adequate, this inconsistency is disrupting your circadian rhythm and likely impacting your metabolic markers. Aim to keep your bedtime within a 30-minute window each night, even on weekends, and establish a consistent wind-down routine starting at 10pm.",
+    "targetMetric": "Bedtime Variability",
+    "targetValue": 30,
+    "currentValue": 97,
+    "unit": "minutes",
+    "priority": "medium",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "hp-1-5",
+    "category": "stress",
+    "title": "Manage Stress",
+    "recommendation": "Your HRV trends and cortisol patterns suggest you're managing stress reasonably well overall, but there are periodic spikes that correlate with your work schedule. Consider building in short mindfulness breaks during your workday -- even 5 minutes of box breathing between meetings can meaningfully reduce acute cortisol spikes. This is a maintenance priority rather than an urgent concern.",
+    "priority": "low",
+    "createdAt": "2026-03-01T10:00:00Z"
+  }
+]

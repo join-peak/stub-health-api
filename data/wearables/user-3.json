@@ -1,0 +1,1201 @@
+{
+  "userId": "user-3",
+  "source": "whoop",
+  "days": [
+    {
+      "date": "2026-02-22",
+      "steps": 14520,
+      "restingHeartRate": 46,
+      "hrvMs": 92,
+      "respiratoryRate": 13.8,
+      "caloriesBurned": 3120,
+      "strain": 16.8,
+      "recoveryScore": 72,
+      "sleep": {
+        "startTime": "2026-02-21T22:00:00Z",
+        "endTime": "2026-02-22T06:00:00Z",
+        "totalMinutes": 480,
+        "remMinutes": 100,
+        "deepMinutes": 92,
+        "lightMinutes": 252,
+        "awakeMinutes": 36,
+        "sleepScore": 82
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 748 },
+        { "zone": 2, "label": "Light", "minutes": 320 },
+        { "zone": 3, "label": "Moderate", "minutes": 218 },
+        { "zone": 4, "label": "Hard", "minutes": 120 },
+        { "zone": 5, "label": "Max", "minutes": 34 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-001",
+          "activityType": "Running",
+          "startTime": "2026-02-22T06:30:00Z",
+          "endTime": "2026-02-22T07:30:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 680,
+          "avgHeartRate": 158,
+          "maxHeartRate": 185,
+          "strain": 15.8
+        }
+      ]
+    },
+    {
+      "date": "2026-02-23",
+      "steps": 16280,
+      "restingHeartRate": 47,
+      "hrvMs": 85,
+      "respiratoryRate": 14.0,
+      "caloriesBurned": 3350,
+      "strain": 18.2,
+      "recoveryScore": 58,
+      "sleep": {
+        "startTime": "2026-02-22T22:30:00Z",
+        "endTime": "2026-02-23T06:15:00Z",
+        "totalMinutes": 465,
+        "remMinutes": 95,
+        "deepMinutes": 88,
+        "lightMinutes": 248,
+        "awakeMinutes": 34,
+        "sleepScore": 76
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 700 },
+        { "zone": 2, "label": "Light", "minutes": 310 },
+        { "zone": 3, "label": "Moderate", "minutes": 240 },
+        { "zone": 4, "label": "Hard", "minutes": 148 },
+        { "zone": 5, "label": "Max", "minutes": 42 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-002",
+          "activityType": "Cycling",
+          "startTime": "2026-02-23T07:00:00Z",
+          "endTime": "2026-02-23T08:15:00Z",
+          "durationMinutes": 75,
+          "caloriesBurned": 720,
+          "avgHeartRate": 155,
+          "maxHeartRate": 182,
+          "strain": 16.2
+        },
+        {
+          "id": "w-u3-003",
+          "activityType": "Strength Training",
+          "startTime": "2026-02-23T17:00:00Z",
+          "endTime": "2026-02-23T17:45:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 380,
+          "avgHeartRate": 138,
+          "maxHeartRate": 168,
+          "strain": 12.4
+        }
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "steps": 13890,
+      "restingHeartRate": 48,
+      "hrvMs": 78,
+      "respiratoryRate": 14.2,
+      "caloriesBurned": 3050,
+      "strain": 16.5,
+      "recoveryScore": 52,
+      "sleep": {
+        "startTime": "2026-02-23T23:00:00Z",
+        "endTime": "2026-02-24T05:30:00Z",
+        "totalMinutes": 390,
+        "remMinutes": 75,
+        "deepMinutes": 68,
+        "lightMinutes": 222,
+        "awakeMinutes": 25,
+        "sleepScore": 62
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 735 },
+        { "zone": 2, "label": "Light", "minutes": 318 },
+        { "zone": 3, "label": "Moderate", "minutes": 228 },
+        { "zone": 4, "label": "Hard", "minutes": 128 },
+        { "zone": 5, "label": "Max", "minutes": 31 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-004",
+          "activityType": "HIIT",
+          "startTime": "2026-02-24T06:15:00Z",
+          "endTime": "2026-02-24T07:00:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 580,
+          "avgHeartRate": 165,
+          "maxHeartRate": 192,
+          "strain": 16.8
+        }
+      ]
+    },
+    {
+      "date": "2026-02-25",
+      "steps": 12450,
+      "restingHeartRate": 49,
+      "hrvMs": 72,
+      "respiratoryRate": 14.5,
+      "caloriesBurned": 2880,
+      "strain": 15.2,
+      "recoveryScore": 48,
+      "sleep": {
+        "startTime": "2026-02-24T23:30:00Z",
+        "endTime": "2026-02-25T06:00:00Z",
+        "totalMinutes": 390,
+        "remMinutes": 72,
+        "deepMinutes": 65,
+        "lightMinutes": 228,
+        "awakeMinutes": 25,
+        "sleepScore": 60
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 762 },
+        { "zone": 2, "label": "Light", "minutes": 325 },
+        { "zone": 3, "label": "Moderate", "minutes": 210 },
+        { "zone": 4, "label": "Hard", "minutes": 112 },
+        { "zone": 5, "label": "Max", "minutes": 31 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-005",
+          "activityType": "Strength Training",
+          "startTime": "2026-02-25T07:00:00Z",
+          "endTime": "2026-02-25T08:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 480,
+          "avgHeartRate": 142,
+          "maxHeartRate": 172,
+          "strain": 13.5
+        },
+        {
+          "id": "w-u3-006",
+          "activityType": "Running",
+          "startTime": "2026-02-25T16:30:00Z",
+          "endTime": "2026-02-25T17:15:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 520,
+          "avgHeartRate": 155,
+          "maxHeartRate": 180,
+          "strain": 14.2
+        }
+      ]
+    },
+    {
+      "date": "2026-02-26",
+      "steps": 15680,
+      "restingHeartRate": 46,
+      "hrvMs": 95,
+      "respiratoryRate": 13.6,
+      "caloriesBurned": 3200,
+      "strain": 17.4,
+      "recoveryScore": 65,
+      "sleep": {
+        "startTime": "2026-02-25T21:30:00Z",
+        "endTime": "2026-02-26T06:30:00Z",
+        "totalMinutes": 540,
+        "remMinutes": 115,
+        "deepMinutes": 105,
+        "lightMinutes": 278,
+        "awakeMinutes": 42,
+        "sleepScore": 88
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 710 },
+        { "zone": 2, "label": "Light", "minutes": 305 },
+        { "zone": 3, "label": "Moderate", "minutes": 235 },
+        { "zone": 4, "label": "Hard", "minutes": 145 },
+        { "zone": 5, "label": "Max", "minutes": 45 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-007",
+          "activityType": "Swimming",
+          "startTime": "2026-02-26T06:00:00Z",
+          "endTime": "2026-02-26T07:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 620,
+          "avgHeartRate": 148,
+          "maxHeartRate": 178,
+          "strain": 14.8
+        }
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "steps": 17200,
+      "restingHeartRate": 45,
+      "hrvMs": 100,
+      "respiratoryRate": 13.4,
+      "caloriesBurned": 3420,
+      "strain": 19.2,
+      "recoveryScore": 55,
+      "sleep": {
+        "startTime": "2026-02-26T22:00:00Z",
+        "endTime": "2026-02-27T05:45:00Z",
+        "totalMinutes": 465,
+        "remMinutes": 95,
+        "deepMinutes": 85,
+        "lightMinutes": 250,
+        "awakeMinutes": 35,
+        "sleepScore": 74
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 680 },
+        { "zone": 2, "label": "Light", "minutes": 295 },
+        { "zone": 3, "label": "Moderate", "minutes": 255 },
+        { "zone": 4, "label": "Hard", "minutes": 162 },
+        { "zone": 5, "label": "Max", "minutes": 48 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-008",
+          "activityType": "Cycling",
+          "startTime": "2026-02-27T06:30:00Z",
+          "endTime": "2026-02-27T07:45:00Z",
+          "durationMinutes": 75,
+          "caloriesBurned": 740,
+          "avgHeartRate": 160,
+          "maxHeartRate": 188,
+          "strain": 17.0
+        },
+        {
+          "id": "w-u3-009",
+          "activityType": "HIIT",
+          "startTime": "2026-02-27T17:30:00Z",
+          "endTime": "2026-02-27T18:15:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 540,
+          "avgHeartRate": 162,
+          "maxHeartRate": 190,
+          "strain": 15.8
+        }
+      ]
+    },
+    {
+      "date": "2026-02-28",
+      "steps": 7250,
+      "restingHeartRate": 50,
+      "hrvMs": 75,
+      "respiratoryRate": 14.8,
+      "caloriesBurned": 2380,
+      "strain": 7.2,
+      "recoveryScore": 42,
+      "sleep": {
+        "startTime": "2026-02-28T00:00:00Z",
+        "endTime": "2026-02-28T07:30:00Z",
+        "totalMinutes": 450,
+        "remMinutes": 90,
+        "deepMinutes": 82,
+        "lightMinutes": 245,
+        "awakeMinutes": 33,
+        "sleepScore": 68
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 920 },
+        { "zone": 2, "label": "Light", "minutes": 350 },
+        { "zone": 3, "label": "Moderate", "minutes": 125 },
+        { "zone": 4, "label": "Hard", "minutes": 38 },
+        { "zone": 5, "label": "Max", "minutes": 7 }
+      ],
+      "workouts": []
+    },
+    {
+      "date": "2026-03-01",
+      "steps": 14180,
+      "restingHeartRate": 46,
+      "hrvMs": 88,
+      "respiratoryRate": 13.9,
+      "caloriesBurned": 3080,
+      "strain": 16.2,
+      "recoveryScore": 70,
+      "sleep": {
+        "startTime": "2026-02-28T21:45:00Z",
+        "endTime": "2026-03-01T06:30:00Z",
+        "totalMinutes": 525,
+        "remMinutes": 110,
+        "deepMinutes": 100,
+        "lightMinutes": 275,
+        "awakeMinutes": 40,
+        "sleepScore": 85
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 740 },
+        { "zone": 2, "label": "Light", "minutes": 315 },
+        { "zone": 3, "label": "Moderate", "minutes": 225 },
+        { "zone": 4, "label": "Hard", "minutes": 128 },
+        { "zone": 5, "label": "Max", "minutes": 32 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-010",
+          "activityType": "Running",
+          "startTime": "2026-03-01T07:00:00Z",
+          "endTime": "2026-03-01T07:55:00Z",
+          "durationMinutes": 55,
+          "caloriesBurned": 650,
+          "avgHeartRate": 156,
+          "maxHeartRate": 184,
+          "strain": 15.5
+        }
+      ]
+    },
+    {
+      "date": "2026-03-02",
+      "steps": 15920,
+      "restingHeartRate": 47,
+      "hrvMs": 82,
+      "respiratoryRate": 14.1,
+      "caloriesBurned": 3280,
+      "strain": 17.8,
+      "recoveryScore": 60,
+      "sleep": {
+        "startTime": "2026-03-01T22:15:00Z",
+        "endTime": "2026-03-02T05:45:00Z",
+        "totalMinutes": 450,
+        "remMinutes": 88,
+        "deepMinutes": 80,
+        "lightMinutes": 248,
+        "awakeMinutes": 34,
+        "sleepScore": 72
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 705 },
+        { "zone": 2, "label": "Light", "minutes": 308 },
+        { "zone": 3, "label": "Moderate", "minutes": 238 },
+        { "zone": 4, "label": "Hard", "minutes": 145 },
+        { "zone": 5, "label": "Max", "minutes": 44 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-011",
+          "activityType": "Cycling",
+          "startTime": "2026-03-02T06:30:00Z",
+          "endTime": "2026-03-02T07:40:00Z",
+          "durationMinutes": 70,
+          "caloriesBurned": 700,
+          "avgHeartRate": 152,
+          "maxHeartRate": 180,
+          "strain": 15.8
+        },
+        {
+          "id": "w-u3-012",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-02T17:00:00Z",
+          "endTime": "2026-03-02T17:40:00Z",
+          "durationMinutes": 40,
+          "caloriesBurned": 350,
+          "avgHeartRate": 135,
+          "maxHeartRate": 165,
+          "strain": 11.5
+        }
+      ]
+    },
+    {
+      "date": "2026-03-03",
+      "steps": 13250,
+      "restingHeartRate": 48,
+      "hrvMs": 76,
+      "respiratoryRate": 14.3,
+      "caloriesBurned": 2950,
+      "strain": 15.8,
+      "recoveryScore": 50,
+      "sleep": {
+        "startTime": "2026-03-02T23:30:00Z",
+        "endTime": "2026-03-03T06:00:00Z",
+        "totalMinutes": 390,
+        "remMinutes": 74,
+        "deepMinutes": 68,
+        "lightMinutes": 223,
+        "awakeMinutes": 25,
+        "sleepScore": 63
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 752 },
+        { "zone": 2, "label": "Light", "minutes": 320 },
+        { "zone": 3, "label": "Moderate", "minutes": 218 },
+        { "zone": 4, "label": "Hard", "minutes": 118 },
+        { "zone": 5, "label": "Max", "minutes": 32 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-013",
+          "activityType": "HIIT",
+          "startTime": "2026-03-03T06:15:00Z",
+          "endTime": "2026-03-03T07:05:00Z",
+          "durationMinutes": 50,
+          "caloriesBurned": 600,
+          "avgHeartRate": 168,
+          "maxHeartRate": 194,
+          "strain": 17.2
+        }
+      ]
+    },
+    {
+      "date": "2026-03-04",
+      "steps": 11890,
+      "restingHeartRate": 49,
+      "hrvMs": 70,
+      "respiratoryRate": 14.6,
+      "caloriesBurned": 2820,
+      "strain": 14.8,
+      "recoveryScore": 45,
+      "sleep": {
+        "startTime": "2026-03-04T00:00:00Z",
+        "endTime": "2026-03-04T06:30:00Z",
+        "totalMinutes": 390,
+        "remMinutes": 72,
+        "deepMinutes": 65,
+        "lightMinutes": 228,
+        "awakeMinutes": 25,
+        "sleepScore": 58
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 770 },
+        { "zone": 2, "label": "Light", "minutes": 328 },
+        { "zone": 3, "label": "Moderate", "minutes": 205 },
+        { "zone": 4, "label": "Hard", "minutes": 108 },
+        { "zone": 5, "label": "Max", "minutes": 29 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-014",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-04T07:00:00Z",
+          "endTime": "2026-03-04T08:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 470,
+          "avgHeartRate": 140,
+          "maxHeartRate": 170,
+          "strain": 13.2
+        },
+        {
+          "id": "w-u3-015",
+          "activityType": "Running",
+          "startTime": "2026-03-04T16:30:00Z",
+          "endTime": "2026-03-04T17:10:00Z",
+          "durationMinutes": 40,
+          "caloriesBurned": 480,
+          "avgHeartRate": 152,
+          "maxHeartRate": 178,
+          "strain": 13.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "steps": 14750,
+      "restingHeartRate": 45,
+      "hrvMs": 98,
+      "respiratoryRate": 13.5,
+      "caloriesBurned": 3150,
+      "strain": 17.0,
+      "recoveryScore": 68,
+      "sleep": {
+        "startTime": "2026-03-04T21:30:00Z",
+        "endTime": "2026-03-05T06:15:00Z",
+        "totalMinutes": 525,
+        "remMinutes": 108,
+        "deepMinutes": 100,
+        "lightMinutes": 278,
+        "awakeMinutes": 39,
+        "sleepScore": 86
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 720 },
+        { "zone": 2, "label": "Light", "minutes": 310 },
+        { "zone": 3, "label": "Moderate", "minutes": 232 },
+        { "zone": 4, "label": "Hard", "minutes": 138 },
+        { "zone": 5, "label": "Max", "minutes": 40 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-016",
+          "activityType": "Swimming",
+          "startTime": "2026-03-05T06:00:00Z",
+          "endTime": "2026-03-05T07:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 640,
+          "avgHeartRate": 150,
+          "maxHeartRate": 180,
+          "strain": 15.0
+        }
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "steps": 16450,
+      "restingHeartRate": 46,
+      "hrvMs": 90,
+      "respiratoryRate": 13.7,
+      "caloriesBurned": 3380,
+      "strain": 18.5,
+      "recoveryScore": 55,
+      "sleep": {
+        "startTime": "2026-03-05T22:30:00Z",
+        "endTime": "2026-03-06T06:00:00Z",
+        "totalMinutes": 450,
+        "remMinutes": 92,
+        "deepMinutes": 82,
+        "lightMinutes": 242,
+        "awakeMinutes": 34,
+        "sleepScore": 72
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 690 },
+        { "zone": 2, "label": "Light", "minutes": 298 },
+        { "zone": 3, "label": "Moderate", "minutes": 248 },
+        { "zone": 4, "label": "Hard", "minutes": 155 },
+        { "zone": 5, "label": "Max", "minutes": 49 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-017",
+          "activityType": "Running",
+          "startTime": "2026-03-06T06:30:00Z",
+          "endTime": "2026-03-06T07:30:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 690,
+          "avgHeartRate": 158,
+          "maxHeartRate": 186,
+          "strain": 16.0
+        },
+        {
+          "id": "w-u3-018",
+          "activityType": "HIIT",
+          "startTime": "2026-03-06T17:00:00Z",
+          "endTime": "2026-03-06T17:35:00Z",
+          "durationMinutes": 35,
+          "caloriesBurned": 450,
+          "avgHeartRate": 160,
+          "maxHeartRate": 188,
+          "strain": 14.5
+        }
+      ]
+    },
+    {
+      "date": "2026-03-07",
+      "steps": 6820,
+      "restingHeartRate": 50,
+      "hrvMs": 72,
+      "respiratoryRate": 14.9,
+      "caloriesBurned": 2350,
+      "strain": 6.8,
+      "recoveryScore": 40,
+      "sleep": {
+        "startTime": "2026-03-07T00:00:00Z",
+        "endTime": "2026-03-07T08:00:00Z",
+        "totalMinutes": 480,
+        "remMinutes": 98,
+        "deepMinutes": 90,
+        "lightMinutes": 255,
+        "awakeMinutes": 37,
+        "sleepScore": 75
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 935 },
+        { "zone": 2, "label": "Light", "minutes": 345 },
+        { "zone": 3, "label": "Moderate", "minutes": 118 },
+        { "zone": 4, "label": "Hard", "minutes": 35 },
+        { "zone": 5, "label": "Max", "minutes": 7 }
+      ],
+      "workouts": []
+    },
+    {
+      "date": "2026-03-08",
+      "steps": 13950,
+      "restingHeartRate": 45,
+      "hrvMs": 105,
+      "respiratoryRate": 13.2,
+      "caloriesBurned": 3100,
+      "strain": 16.5,
+      "recoveryScore": 82,
+      "sleep": {
+        "startTime": "2026-03-07T21:30:00Z",
+        "endTime": "2026-03-08T06:45:00Z",
+        "totalMinutes": 555,
+        "remMinutes": 118,
+        "deepMinutes": 108,
+        "lightMinutes": 285,
+        "awakeMinutes": 44,
+        "sleepScore": 90
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 742 },
+        { "zone": 2, "label": "Light", "minutes": 318 },
+        { "zone": 3, "label": "Moderate", "minutes": 225 },
+        { "zone": 4, "label": "Hard", "minutes": 130 },
+        { "zone": 5, "label": "Max", "minutes": 25 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-019",
+          "activityType": "Running",
+          "startTime": "2026-03-08T07:00:00Z",
+          "endTime": "2026-03-08T08:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 670,
+          "avgHeartRate": 155,
+          "maxHeartRate": 183,
+          "strain": 15.6
+        }
+      ]
+    },
+    {
+      "date": "2026-03-09",
+      "steps": 15380,
+      "restingHeartRate": 47,
+      "hrvMs": 88,
+      "respiratoryRate": 13.8,
+      "caloriesBurned": 3250,
+      "strain": 17.5,
+      "recoveryScore": 62,
+      "sleep": {
+        "startTime": "2026-03-08T22:15:00Z",
+        "endTime": "2026-03-09T06:00:00Z",
+        "totalMinutes": 465,
+        "remMinutes": 95,
+        "deepMinutes": 85,
+        "lightMinutes": 250,
+        "awakeMinutes": 35,
+        "sleepScore": 76
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 708 },
+        { "zone": 2, "label": "Light", "minutes": 305 },
+        { "zone": 3, "label": "Moderate", "minutes": 238 },
+        { "zone": 4, "label": "Hard", "minutes": 148 },
+        { "zone": 5, "label": "Max", "minutes": 41 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-020",
+          "activityType": "Cycling",
+          "startTime": "2026-03-09T07:00:00Z",
+          "endTime": "2026-03-09T08:10:00Z",
+          "durationMinutes": 70,
+          "caloriesBurned": 710,
+          "avgHeartRate": 154,
+          "maxHeartRate": 182,
+          "strain": 15.9
+        },
+        {
+          "id": "w-u3-021",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-09T16:30:00Z",
+          "endTime": "2026-03-09T17:15:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 390,
+          "avgHeartRate": 138,
+          "maxHeartRate": 168,
+          "strain": 12.2
+        }
+      ]
+    },
+    {
+      "date": "2026-03-10",
+      "steps": 12580,
+      "restingHeartRate": 48,
+      "hrvMs": 80,
+      "respiratoryRate": 14.2,
+      "caloriesBurned": 2920,
+      "strain": 15.5,
+      "recoveryScore": 52,
+      "sleep": null,
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 758 },
+        { "zone": 2, "label": "Light", "minutes": 322 },
+        { "zone": 3, "label": "Moderate", "minutes": 215 },
+        { "zone": 4, "label": "Hard", "minutes": 115 },
+        { "zone": 5, "label": "Max", "minutes": 30 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-022",
+          "activityType": "HIIT",
+          "startTime": "2026-03-10T06:30:00Z",
+          "endTime": "2026-03-10T07:15:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 570,
+          "avgHeartRate": 166,
+          "maxHeartRate": 192,
+          "strain": 16.5
+        }
+      ]
+    },
+    {
+      "date": "2026-03-11",
+      "steps": 11650,
+      "restingHeartRate": 49,
+      "hrvMs": 74,
+      "respiratoryRate": 14.5,
+      "caloriesBurned": 2780,
+      "strain": 14.5,
+      "recoveryScore": 46,
+      "sleep": {
+        "startTime": "2026-03-10T23:00:00Z",
+        "endTime": "2026-03-11T06:00:00Z",
+        "totalMinutes": 420,
+        "remMinutes": 82,
+        "deepMinutes": 72,
+        "lightMinutes": 238,
+        "awakeMinutes": 28,
+        "sleepScore": 65
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 775 },
+        { "zone": 2, "label": "Light", "minutes": 330 },
+        { "zone": 3, "label": "Moderate", "minutes": 200 },
+        { "zone": 4, "label": "Hard", "minutes": 105 },
+        { "zone": 5, "label": "Max", "minutes": 30 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-023",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-11T07:00:00Z",
+          "endTime": "2026-03-11T08:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 460,
+          "avgHeartRate": 140,
+          "maxHeartRate": 172,
+          "strain": 13.0
+        },
+        {
+          "id": "w-u3-024",
+          "activityType": "HIIT",
+          "startTime": "2026-03-11T17:00:00Z",
+          "endTime": "2026-03-11T17:30:00Z",
+          "durationMinutes": 30,
+          "caloriesBurned": 380,
+          "avgHeartRate": 158,
+          "maxHeartRate": 185,
+          "strain": 13.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-12",
+      "steps": 14850,
+      "restingHeartRate": 46,
+      "hrvMs": 92,
+      "respiratoryRate": 13.7,
+      "caloriesBurned": 3180,
+      "strain": 17.2,
+      "recoveryScore": 65,
+      "sleep": {
+        "startTime": "2026-03-11T21:45:00Z",
+        "endTime": "2026-03-12T06:30:00Z",
+        "totalMinutes": 525,
+        "remMinutes": 110,
+        "deepMinutes": 98,
+        "lightMinutes": 278,
+        "awakeMinutes": 39,
+        "sleepScore": 84
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 715 },
+        { "zone": 2, "label": "Light", "minutes": 308 },
+        { "zone": 3, "label": "Moderate", "minutes": 235 },
+        { "zone": 4, "label": "Hard", "minutes": 140 },
+        { "zone": 5, "label": "Max", "minutes": 42 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-025",
+          "activityType": "Swimming",
+          "startTime": "2026-03-12T06:00:00Z",
+          "endTime": "2026-03-12T07:05:00Z",
+          "durationMinutes": 65,
+          "caloriesBurned": 660,
+          "avgHeartRate": 152,
+          "maxHeartRate": 182,
+          "strain": 15.5
+        }
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "steps": 16780,
+      "restingHeartRate": 45,
+      "hrvMs": 102,
+      "respiratoryRate": 13.3,
+      "caloriesBurned": 3450,
+      "strain": 19.5,
+      "recoveryScore": 58,
+      "sleep": {
+        "startTime": "2026-03-12T22:00:00Z",
+        "endTime": "2026-03-13T06:00:00Z",
+        "totalMinutes": 480,
+        "remMinutes": 98,
+        "deepMinutes": 90,
+        "lightMinutes": 255,
+        "awakeMinutes": 37,
+        "sleepScore": 78
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 672 },
+        { "zone": 2, "label": "Light", "minutes": 290 },
+        { "zone": 3, "label": "Moderate", "minutes": 260 },
+        { "zone": 4, "label": "Hard", "minutes": 168 },
+        { "zone": 5, "label": "Max", "minutes": 50 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-026",
+          "activityType": "Cycling",
+          "startTime": "2026-03-13T06:30:00Z",
+          "endTime": "2026-03-13T07:45:00Z",
+          "durationMinutes": 75,
+          "caloriesBurned": 750,
+          "avgHeartRate": 162,
+          "maxHeartRate": 190,
+          "strain": 17.5
+        },
+        {
+          "id": "w-u3-027",
+          "activityType": "Running",
+          "startTime": "2026-03-13T17:30:00Z",
+          "endTime": "2026-03-13T18:10:00Z",
+          "durationMinutes": 40,
+          "caloriesBurned": 480,
+          "avgHeartRate": 155,
+          "maxHeartRate": 182,
+          "strain": 14.0
+        }
+      ]
+    },
+    {
+      "date": "2026-03-14",
+      "steps": 8120,
+      "restingHeartRate": 50,
+      "hrvMs": 73,
+      "respiratoryRate": 15.0,
+      "caloriesBurned": 2400,
+      "strain": 7.5,
+      "recoveryScore": 42,
+      "sleep": {
+        "startTime": "2026-03-13T23:30:00Z",
+        "endTime": "2026-03-14T08:00:00Z",
+        "totalMinutes": 510,
+        "remMinutes": 105,
+        "deepMinutes": 95,
+        "lightMinutes": 272,
+        "awakeMinutes": 38,
+        "sleepScore": 80
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 925 },
+        { "zone": 2, "label": "Light", "minutes": 348 },
+        { "zone": 3, "label": "Moderate", "minutes": 122 },
+        { "zone": 4, "label": "Hard", "minutes": 38 },
+        { "zone": 5, "label": "Max", "minutes": 7 }
+      ],
+      "workouts": []
+    },
+    {
+      "date": "2026-03-15",
+      "steps": 14320,
+      "restingHeartRate": 44,
+      "hrvMs": 110,
+      "respiratoryRate": 13.1,
+      "caloriesBurned": 3090,
+      "strain": 16.0,
+      "recoveryScore": 88,
+      "sleep": {
+        "startTime": "2026-03-14T21:00:00Z",
+        "endTime": "2026-03-15T06:30:00Z",
+        "totalMinutes": 570,
+        "remMinutes": 120,
+        "deepMinutes": 110,
+        "lightMinutes": 295,
+        "awakeMinutes": 45,
+        "sleepScore": 90
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 738 },
+        { "zone": 2, "label": "Light", "minutes": 315 },
+        { "zone": 3, "label": "Moderate", "minutes": 222 },
+        { "zone": 4, "label": "Hard", "minutes": 128 },
+        { "zone": 5, "label": "Max", "minutes": 37 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-028",
+          "activityType": "Running",
+          "startTime": "2026-03-15T07:00:00Z",
+          "endTime": "2026-03-15T08:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 680,
+          "avgHeartRate": 157,
+          "maxHeartRate": 185,
+          "strain": 15.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-16",
+      "steps": 15650,
+      "restingHeartRate": 46,
+      "hrvMs": 94,
+      "respiratoryRate": 13.6,
+      "caloriesBurned": 3300,
+      "strain": 18.0,
+      "recoveryScore": 64,
+      "sleep": {
+        "startTime": "2026-03-15T22:30:00Z",
+        "endTime": "2026-03-16T06:00:00Z",
+        "totalMinutes": 450,
+        "remMinutes": 90,
+        "deepMinutes": 82,
+        "lightMinutes": 245,
+        "awakeMinutes": 33,
+        "sleepScore": 73
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 698 },
+        { "zone": 2, "label": "Light", "minutes": 302 },
+        { "zone": 3, "label": "Moderate", "minutes": 242 },
+        { "zone": 4, "label": "Hard", "minutes": 152 },
+        { "zone": 5, "label": "Max", "minutes": 46 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-029",
+          "activityType": "Cycling",
+          "startTime": "2026-03-16T06:30:00Z",
+          "endTime": "2026-03-16T07:40:00Z",
+          "durationMinutes": 70,
+          "caloriesBurned": 720,
+          "avgHeartRate": 156,
+          "maxHeartRate": 184,
+          "strain": 16.2
+        },
+        {
+          "id": "w-u3-030",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-16T17:00:00Z",
+          "endTime": "2026-03-16T17:45:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 380,
+          "avgHeartRate": 136,
+          "maxHeartRate": 166,
+          "strain": 12.0
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "steps": 13480,
+      "restingHeartRate": 48,
+      "hrvMs": 78,
+      "respiratoryRate": 14.2,
+      "caloriesBurned": 2980,
+      "strain": 16.2,
+      "recoveryScore": 50,
+      "sleep": {
+        "startTime": "2026-03-16T23:00:00Z",
+        "endTime": "2026-03-17T06:00:00Z",
+        "totalMinutes": 420,
+        "remMinutes": 82,
+        "deepMinutes": 75,
+        "lightMinutes": 235,
+        "awakeMinutes": 28,
+        "sleepScore": 66
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 738 },
+        { "zone": 2, "label": "Light", "minutes": 318 },
+        { "zone": 3, "label": "Moderate", "minutes": 225 },
+        { "zone": 4, "label": "Hard", "minutes": 132 },
+        { "zone": 5, "label": "Max", "minutes": 27 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-031",
+          "activityType": "HIIT",
+          "startTime": "2026-03-17T06:15:00Z",
+          "endTime": "2026-03-17T07:00:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 560,
+          "avgHeartRate": 164,
+          "maxHeartRate": 192,
+          "strain": 16.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "steps": 12280,
+      "restingHeartRate": 49,
+      "hrvMs": 72,
+      "respiratoryRate": 14.4,
+      "caloriesBurned": 2860,
+      "strain": 18.5,
+      "recoveryScore": 44,
+      "sleep": {
+        "startTime": "2026-03-17T23:30:00Z",
+        "endTime": "2026-03-18T06:00:00Z",
+        "totalMinutes": 390,
+        "remMinutes": 72,
+        "deepMinutes": 65,
+        "lightMinutes": 228,
+        "awakeMinutes": 25,
+        "sleepScore": 58
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 688 },
+        { "zone": 2, "label": "Light", "minutes": 298 },
+        { "zone": 3, "label": "Moderate", "minutes": 250 },
+        { "zone": 4, "label": "Hard", "minutes": 158 },
+        { "zone": 5, "label": "Max", "minutes": 46 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-032",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-18T07:00:00Z",
+          "endTime": "2026-03-18T08:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 480,
+          "avgHeartRate": 142,
+          "maxHeartRate": 174,
+          "strain": 13.5
+        },
+        {
+          "id": "w-u3-033",
+          "activityType": "Cycling",
+          "startTime": "2026-03-18T16:00:00Z",
+          "endTime": "2026-03-18T17:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 620,
+          "avgHeartRate": 150,
+          "maxHeartRate": 178,
+          "strain": 14.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-19",
+      "steps": 15120,
+      "restingHeartRate": 46,
+      "hrvMs": 96,
+      "respiratoryRate": 13.5,
+      "caloriesBurned": 3220,
+      "strain": 17.0,
+      "recoveryScore": 62,
+      "sleep": {
+        "startTime": "2026-03-18T22:00:00Z",
+        "endTime": "2026-03-19T06:15:00Z",
+        "totalMinutes": 495,
+        "remMinutes": 102,
+        "deepMinutes": 92,
+        "lightMinutes": 262,
+        "awakeMinutes": 39,
+        "sleepScore": 80
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 720 },
+        { "zone": 2, "label": "Light", "minutes": 312 },
+        { "zone": 3, "label": "Moderate", "minutes": 230 },
+        { "zone": 4, "label": "Hard", "minutes": 138 },
+        { "zone": 5, "label": "Max", "minutes": 40 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-034",
+          "activityType": "Swimming",
+          "startTime": "2026-03-19T06:00:00Z",
+          "endTime": "2026-03-19T07:00:00Z",
+          "durationMinutes": 60,
+          "caloriesBurned": 630,
+          "avgHeartRate": 148,
+          "maxHeartRate": 178,
+          "strain": 14.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-20",
+      "steps": 17450,
+      "restingHeartRate": 45,
+      "hrvMs": 108,
+      "respiratoryRate": 13.2,
+      "caloriesBurned": 3480,
+      "strain": 19.8,
+      "recoveryScore": 56,
+      "sleep": {
+        "startTime": "2026-03-19T22:30:00Z",
+        "endTime": "2026-03-20T06:00:00Z",
+        "totalMinutes": 450,
+        "remMinutes": 90,
+        "deepMinutes": 82,
+        "lightMinutes": 245,
+        "awakeMinutes": 33,
+        "sleepScore": 72
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 665 },
+        { "zone": 2, "label": "Light", "minutes": 288 },
+        { "zone": 3, "label": "Moderate", "minutes": 262 },
+        { "zone": 4, "label": "Hard", "minutes": 172 },
+        { "zone": 5, "label": "Max", "minutes": 53 }
+      ],
+      "workouts": [
+        {
+          "id": "w-u3-035",
+          "activityType": "Running",
+          "startTime": "2026-03-20T06:30:00Z",
+          "endTime": "2026-03-20T07:35:00Z",
+          "durationMinutes": 65,
+          "caloriesBurned": 730,
+          "avgHeartRate": 160,
+          "maxHeartRate": 190,
+          "strain": 17.2
+        },
+        {
+          "id": "w-u3-036",
+          "activityType": "Strength Training",
+          "startTime": "2026-03-20T17:00:00Z",
+          "endTime": "2026-03-20T17:45:00Z",
+          "durationMinutes": 45,
+          "caloriesBurned": 400,
+          "avgHeartRate": 140,
+          "maxHeartRate": 170,
+          "strain": 12.8
+        }
+      ]
+    },
+    {
+      "date": "2026-03-21",
+      "steps": 7580,
+      "restingHeartRate": 50,
+      "hrvMs": 78,
+      "respiratoryRate": 14.6,
+      "caloriesBurned": 2420,
+      "strain": 7.8,
+      "recoveryScore": 48,
+      "sleep": {
+        "startTime": "2026-03-20T23:00:00Z",
+        "endTime": "2026-03-21T07:30:00Z",
+        "totalMinutes": 510,
+        "remMinutes": 105,
+        "deepMinutes": 95,
+        "lightMinutes": 272,
+        "awakeMinutes": 38,
+        "sleepScore": 82
+      },
+      "heartRateZones": [
+        { "zone": 1, "label": "Rest", "minutes": 918 },
+        { "zone": 2, "label": "Light", "minutes": 348 },
+        { "zone": 3, "label": "Moderate", "minutes": 128 },
+        { "zone": 4, "label": "Hard", "minutes": 40 },
+        { "zone": 5, "label": "Max", "minutes": 6 }
+      ],
+      "workouts": []
+    }
+  ]
+}

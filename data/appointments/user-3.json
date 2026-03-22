@@ -1,0 +1,29 @@
+[
+  {
+    "id": "apt-u3-001",
+    "type": "blood_draw",
+    "providerName": "Dr. Emily Tanaka",
+    "scheduledAt": "2026-03-02T07:00:00Z",
+    "location": "Peak Performance Center, 789 Athletic Way",
+    "status": "completed",
+    "notes": "Comprehensive athletic panel: hormones, iron, vitamin D"
+  },
+  {
+    "id": "apt-u3-002",
+    "type": "consultation",
+    "providerName": "Dr. Michael Rivera",
+    "scheduledAt": "2026-03-12T15:00:00Z",
+    "location": "Peak Performance Center, 789 Athletic Way",
+    "status": "completed",
+    "notes": "Sports medicine check-in, review training load and recovery markers"
+  },
+  {
+    "id": "apt-u3-003",
+    "type": "follow_up",
+    "providerName": "Dr. Emily Tanaka",
+    "scheduledAt": "2026-04-05T08:00:00Z",
+    "location": "Peak Performance Center, 789 Athletic Way",
+    "status": "upcoming",
+    "notes": "Review blood work and adjust supplement protocol"
+  }
+]
